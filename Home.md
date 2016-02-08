@@ -1,15 +1,15 @@
 # File Format
-{
-    "curseFiles": [
-        {
-            "fileID": (File ID from Curse),
-            "projectID": (Project ID from Curse)
-        }
-    ],
-    "thirdParty": [
-        {
-            "name": (Name of mod),
-            "url": (Static URL you can download the jar from directly)
-        }
-    ]
-}
+`{`
+    `"curseFiles": [`
+        `{`
+            `"fileID": (File ID from Curse),`
+            `"projectID": (Project ID from Curse)`
+        `}`
+    `],`
+    `"thirdParty": [`
+        `{`
+            `"name": (Name of mod),`
+            `"url": (Static URL you can download the jar from directly)`
+        `}`
+    `]`
+`}`
