@@ -13,3 +13,4 @@
             }
         ]
     }
+Note: "curseFiles" can also just be "files" which is the format Curse modpacks' manifest uses.
