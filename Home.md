@@ -2,6 +2,7 @@
     {
        "curseFiles": [
             {
+                "name": (Name of mod),
                 "fileID": (File ID from Curse),
                 "projectID": (Project ID from Curse)
             }
