@@ -1,6 +1,6 @@
 # File Format
     {
-       "curseFiles": [
+       "files": [
             {
                 "name": (Name of mod),
                 "fileID": (File ID from Curse),
@@ -14,4 +14,3 @@
             }
         ]
     }
-Note: "curseFiles" can also just be "files" which is the format Curse modpacks' manifest uses.
