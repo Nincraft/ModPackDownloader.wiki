@@ -21,13 +21,13 @@
 ## Downloading mods
 You can download mods with the manifest.json file that comes with Curse modpacks or create your own. The syntax is as follows...
 
-java -jar modpackdownloader.jar manifest.json folder
+java -jar modpackdownloader.jar -manifest manifest.json -folder mods
 
 modpackdownloader.jar being the [most recent release of ModPack Downloader](https://github.com/Nincraft/ModPackDownloader/releases), manifest.json being the Curse manifest or whatever json you create, and the folder being where you want the mods downloaded.
 
 ## Updating mods
 You can also update your mods. This will find the latest release version of each mod on Curse and update your manifest.json accordingly. Please note that this will not remove any existing mods you have downloaded and you may need to wipe your folder before downloading updates. The syntax for updating is as follows...
 
-java -jar modpackdownloader.jar manifest.json folder -updateMods -releaseType=release
+java -jar modpackdownloader.jar -manifest manifest.json -folder mods -updateMods -releaseType release
 
 Similar to the download syntax but with 2 more fields. -updateMods is required to run the update, and -releaseType lets you specify if you want the latest release or the latest beta version of your mods. Alphas are not synced to Curse so they are not supported at this time.
